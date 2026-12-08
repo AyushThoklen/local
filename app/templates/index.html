@@ -1,0 +1,6 @@
+{% extends 'base.html' %}{% block content %}
+<h1>Welcome to Localguessr</h1>
+{% if current_user.is_authenticated %}<p>Hello, {{ current_user.display_name or current_user.username }}!</p>
+<button data-action="logout">Log out</button>
+{% else %}<p>Create an account or log in to start exploring.</p>{% endif %}
+{% endblock %}

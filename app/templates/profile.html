@@ -1,0 +1,11 @@
+{% extends 'base.html' %}{% block content %}
+<h1>Customize profile</h1><form id="profile-form">
+<label>Username<input name="username" value="{{ user.username }}" required></label>
+<label>Display name<input name="display_name" value="{{ user.display_name }}"></label>
+<label>Bio<textarea name="bio" maxlength="300">{{ user.bio }}</textarea></label>
+<label>Avatar image URL<input name="avatar_url" type="url" value="{{ user.avatar_url }}"></label>
+<button>Save profile</button></form>
+<hr><h2>Delete account</h2><p>This action permanently removes your account.</p>
+<label>Password<input id="delete-password" type="password"></label>
+<label>Type DELETE<input id="delete-confirmation"></label><button data-action="delete-account">Delete account</button>
+{% endblock %}
